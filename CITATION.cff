@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Personalized Federated Learning under Local Supervision"
+message: "If this implementation helps your research, please cite the ICCV 2025 paper."
+type: software
+authors:
+  - family-names: Liu
+    given-names: Qiqi
+  - family-names: Li
+    given-names: Jiaqiang
+  - family-names: Liu
+    given-names: Yuchen
+  - family-names: Jin
+    given-names: Yaochu
+  - family-names: Lyu
+    given-names: Lingjuan
+  - family-names: Wu
+    given-names: Xiaohu
+  - family-names: Yu
+    given-names: Han
+repository-code: "https://github.com/jqLi1626/FedSimSup"
+url: "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_Personalized_Federated_Learning_under_Local_Supervision_ICCV_2025.html"
+date-released: 2025-10-01

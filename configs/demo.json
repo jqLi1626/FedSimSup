@@ -1,0 +1,19 @@
+{
+  "dataset": "synthetic",
+  "num_clients": 12,
+  "num_classes": 4,
+  "samples_per_client": 160,
+  "test_samples_per_client": 80,
+  "feature_dim": 12,
+  "dirichlet_alpha": 0.25,
+  "rounds": 30,
+  "participation_rate": 0.2,
+  "supervisor_epochs": 1,
+  "inter_epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 0.15,
+  "C": 40.0,
+  "gamma": 0.4285714286,
+  "seed": 7,
+  "outputs": "results/demo"
+}

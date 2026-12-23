@@ -1,0 +1,16 @@
+{
+  "dataset": "femnist",
+  "num_clients": 3597,
+  "rounds": 1000,
+  "participation_rate": 0.01,
+  "supervisor_epochs": 2,
+  "inter_epochs": 2,
+  "batch_size": 32,
+  "learning_rate": 0.1,
+  "C": 40.0,
+  "gamma": 0.42857142857142855,
+  "seed": 7,
+  "outputs": "results/femnist",
+  "eval_every": 100,
+  "test_fraction": 0.2
+}

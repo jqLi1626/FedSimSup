@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fedsimsup"
+version = "0.1.0"
+description = "Personalized federated learning with local supervision and similarity-based aggregation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Jiaqiang Li"},
+  {name = "Qiqi Liu"}
+]
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+torch = [
+  "torch>=2.1",
+  "torchvision>=0.16"
+]
+plots = ["matplotlib>=3.7"]
+dev = ["pytest>=7.4", "ruff>=0.5"]
+
+[project.scripts]
+fedsimsup = "fedsimsup.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fedsimsup*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

@@ -1,0 +1,2 @@
+# Only needed when regenerating the presentation crops in assets/figures/.
+PyMuPDF>=1.24

@@ -1,0 +1,18 @@
+{
+  "dataset": "imagenet",
+  "image_size": 64,
+  "dirichlet_alpha": 0.1,
+  "rounds": 1000,
+  "participation_rate": 0.1,
+  "supervisor_epochs": 2,
+  "inter_epochs": 2,
+  "batch_size": 32,
+  "learning_rate": 0.1,
+  "C": 40.0,
+  "gamma": 0.42857142857142855,
+  "seed": 7,
+  "outputs": "results/imagenet",
+  "eval_every": 100,
+  "num_clients": 100,
+  "augmentation": "flip"
+}
